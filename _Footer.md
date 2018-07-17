@@ -1,1 +1,1 @@
-Copyright ©️ 2018. iBrowse. All Rights Reserved
+Copyright ©️ 2018. [iBrowse](http://www.ibrowse.com.au). All Rights Reserved.
