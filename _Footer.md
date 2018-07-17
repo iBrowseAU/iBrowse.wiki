@@ -1,0 +1,1 @@
+Copyright ©️ 2018. iBrowse. All Rights Reserved
